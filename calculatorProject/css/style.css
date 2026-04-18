@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:gray;
+    text-align: center;
+}
+.calculator{
+    background-color: white;
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px grey;
+}
+
+input{
+    width: 90%;
+    padding: 8px;
+    margin: 5px 0;
+    font-size: 16px;
+}
+.button button{
+    width: 60px;
+    height: 40px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.result{
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
